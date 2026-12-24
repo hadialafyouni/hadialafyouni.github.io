@@ -35,7 +35,7 @@ export default function StatusStrip() {
   const label = state === 'checking' ? 'pinging Billfold…' : state === 'up' ? 'Billfold API is live' : 'Billfold API unreachable';
 
   return (
-    <a className="status-strip" href="https://github.com/hadialafyouni/billfold" target="_blank" rel="noreferrer" aria-label={`${label}${ms !== null ? `, ${ms} milliseconds` : ''}`}>
+    <a className="status-strip" href={ENDPOINT} target="_blank" rel="noreferrer" aria-label={`${label}${ms !== null ? `, ${ms} milliseconds` : ''}. Opens the live API response.`}>
       <i className={`dot ${state}`} />
       <span>{label}</span>
       {ms !== null && <span className="soft status-ms">{ms}ms</span>}
