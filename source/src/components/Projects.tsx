@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { ease } from '../hooks';
+import LiveDemo from './LiveDemo';
 import billfoldShot from '../assets/billfold-dashboard.webp';
 import iipShot from '../assets/iip-overview.webp';
 import blueCircleShot from '../assets/blue-circle-app.webp';
@@ -24,6 +25,7 @@ export default function Projects() {
           <p className="soft">A multi-tenant SaaS invoicing and CRM platform, built from the ground up. Every business that signs up gets its own isolated workspace, with tenant-scoped authentication, invoice management with PDF generation, subscription billing on Stripe, and role-based permissions.</p>
           <p className="soft">The part I cared most about getting right was the tenant isolation itself. Every database query is scoped to the tenant from the authenticated JWT, never from a URL or request body, so one tenant can't read, list or even detect another's data. Backed by automated tests and CI, and runs on Stripe in test mode.</p>
           <a className="link" href="https://github.com/hadialafyouni/billfold" target="_blank" rel="noreferrer">View the code on GitHub</a>
+          <LiveDemo />
         </div>
       </div>
 

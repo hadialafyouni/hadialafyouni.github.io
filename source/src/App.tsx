@@ -9,7 +9,6 @@ import Games from './components/Games';
 import Projects from './components/Projects';
 import Testimonials from './components/Testimonials';
 import SocialDock from './components/SocialDock';
-import StatusStrip from './components/StatusStrip';
 import Contact from './components/Contact';
 import { GithubIcon, LinkedinIcon } from './components/Icons';
 import { certificates, github, history, linkedin, skills } from './data';
@@ -115,7 +114,6 @@ export default function App() {
       </main>
       <footer className="wrap soft small foot">
         <span>© 2026 Hadi Afyouni. Built with React and TypeScript.</span>
-        <StatusStrip />
         <span className="foot-links">
           <a href={github} target="_blank" rel="noreferrer" aria-label="GitHub"><GithubIcon /></a>
           <a href={linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedinIcon /></a>
